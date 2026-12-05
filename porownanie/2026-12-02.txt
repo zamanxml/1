@@ -1,0 +1,177 @@
+Porównanie feedów, 2026-12-02 06:06 czasu PL
+ZRODLO = oryginalny feed, ODBICIE = zamanxml/feed/kompre.xml, NOWY = ten repo, 1.xml (z Shopera)
+
+################ ZRODLO  vs  ODBICIE ################
+ZRODLO: 4142 ofert, ODBICIE: 4142 ofert
+tylko w ZRODLO: 0, tylko w ODBICIE: 0
+wspólne: 4142
+
+################ ZRODLO  vs  NOWY ################
+ZRODLO: 4142 ofert, NOWY: 3500 ofert
+tylko w ZRODLO: 643, tylko w NOWY: 1
+wspólne: 3499
+
+== desc: 3499 różnic
+  id 451: ZRODLO='"Torba do laptopa  - 12" 12,5" 13,3" 14"" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawnoś'
+         NOWY='Torba do laptopa - 12" 12,5" 13,3" 14" to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy.'
+  id 452: ZRODLO='"Torba na laptop FUJITSU SIEMENS 15,6\'\'" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawnośc'
+         NOWY="Torba na laptop FUJITSU SIEMENS 15,6'' to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy."
+  id 462: ZRODLO='"Torba etui do laptopa - PORT - 12,5"" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawności.'
+         NOWY='Torba etui do laptopa - PORT - 12,5" to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy.'
+
+== imgs: 2648 różnic
+  id 451: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/d659d39e3614e03d7e97542af98fea37.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/e7"
+         NOWY='[]'
+  id 452: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/b26dd78fba75ce37f7975df26f39208a.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/ff"
+         NOWY='[]'
+  id 462: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/73761e124b8d154d3e08f4389a702f3b.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/62"
+         NOWY='[]'
+
+== attrs(kolejność): 509 różnic
+  id 5445: tylko ZRODLO [] | tylko NOWY []
+  id 6281: tylko ZRODLO [] | tylko NOWY []
+  id 6282: tylko ZRODLO [] | tylko NOWY []
+
+== attrs(treść): 329 różnic
+  id 5705: tylko ZRODLO [('Marka', 'Hynix'), ('Stan', 'Leżak magazynowy / z demontażu')] | tylko NOWY []
+  id 6308: tylko ZRODLO [('Pivot', 'Tak'), ('Regulacja kąta nachylenia', 'Tak'), ('Regulacja wysokości', 'Tak')] | tylko NOWY []
+  id 6333: tylko ZRODLO [('Pivot', 'Tak'), ('Regulacja wysokości', 'Tak')] | tylko NOWY []
+
+== avail: 47 różnic
+  id 6333: ZRODLO='1'
+         NOWY='99'
+  id 6342: ZRODLO='1'
+         NOWY='99'
+  id 6630: ZRODLO='1'
+         NOWY='99'
+
+== basket: 47 różnic
+  id 6333: ZRODLO='1'
+         NOWY='0'
+  id 6342: ZRODLO='1'
+         NOWY='0'
+  id 6630: ZRODLO='1'
+         NOWY='0'
+
+== stock: 40 różnic
+  id 4754: ZRODLO='9975'
+         NOWY='9974'
+  id 6342: ZRODLO='20'
+         NOWY='0'
+  id 6630: ZRODLO='12'
+         NOWY='0'
+
+== cat: 16 różnic
+  id 7450: ZRODLO='Laptopy 17 cali'
+         NOWY='Laptopy'
+  id 7512: ZRODLO='Laptopy 17 cali'
+         NOWY='Laptopy'
+  id 7515: ZRODLO='Laptopy 14 cali'
+         NOWY='Laptopy'
+
+== price: 8 różnic
+  id 7178: ZRODLO='3299'
+         NOWY='3499'
+  id 8836: ZRODLO='4649'
+         NOWY='4749'
+  id 9941: ZRODLO='5399'
+         NOWY='5499'
+
+== name: 3 różnic
+  id 10256: ZRODLO='Komputer Dell Optiplex 7060  i3-8100T 8GB 256GB Windows 11 Micro / Mini / Tiny [A] '
+         NOWY='Komputer Dell Optiplex 7060 i3-8100T 8GB 256GB Windows 11 Micro / Mini / Tiny- Brak Front Panelu'
+  id 10442: ZRODLO='Komputer HP Pro 400 G9 Mini i5-14500T 16GB DDR5 512GB SSD NVME WIFI WINDOWS 11 PRO [A]'
+         NOWY='Komputer HP Pro 400 G9 Mini i5-14400T 16GB DDR5 512GB SSD NVME WIFI WINDOWS 11 PRO [A]'
+  id 10544: ZRODLO='Laptop HP Chromebook 14 G7 Celeron N4500 | 4GB 32GB eMMC | 14" 1366 x 768 | ChromeOS [A] '
+         NOWY='Laptop HP Chromebook 14 G7 Celeron N4500 | 4GB 32GB eMMC | 14" 1366 x 768 | ChromeOS [A-] '
+
+== url: 2 różnic
+  id 10256: ZRODLO='https://kompre.pl/pl/p/Komputer-Dell-Optiplex-7060-i3-8100T-8GB-256GB-Windows-11-Micro-Mini-Tiny-A-/10256'
+         NOWY='https://kompre.pl/pl/p/Komputer-Dell-Optiplex-7060-i3-8100T-8GB-256GB-Windows-11-Micro-Mini-Tiny-Brak-Front-Panelu/10256'
+  id 10442: ZRODLO='https://kompre.pl/pl/p/Komputer-HP-Pro-400-G9-Mini-i5-14500T-16GB-DDR5-512GB-SSD-NVME-WIFI-WINDOWS-11-PRO-A/10442'
+         NOWY='https://kompre.pl/pl/p/Komputer-HP-Pro-400-G9-Mini-i5-14400T-16GB-DDR5-512GB-SSD-NVME-WIFI-WINDOWS-11-PRO-A/10442'
+
+################ ODBICIE  vs  NOWY ################
+ODBICIE: 4142 ofert, NOWY: 3500 ofert
+tylko w ODBICIE: 643, tylko w NOWY: 1
+wspólne: 3499
+
+== desc: 3499 różnic
+  id 451: ODBICIE='"Torba do laptopa  - 12" 12,5" 13,3" 14"" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawnoś'
+         NOWY='Torba do laptopa - 12" 12,5" 13,3" 14" to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy.'
+  id 452: ODBICIE='"Torba na laptop FUJITSU SIEMENS 15,6\'\'" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawnośc'
+         NOWY="Torba na laptop FUJITSU SIEMENS 15,6'' to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy."
+  id 462: ODBICIE='"Torba etui do laptopa - PORT - 12,5"" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawności.'
+         NOWY='Torba etui do laptopa - PORT - 12,5" to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy.'
+
+== imgs: 2648 różnic
+  id 451: ODBICIE="['https://sklep998844.shoparena.pl/userdata/public/gfx/d659d39e3614e03d7e97542af98fea37.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/e7"
+         NOWY='[]'
+  id 452: ODBICIE="['https://sklep998844.shoparena.pl/userdata/public/gfx/b26dd78fba75ce37f7975df26f39208a.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/ff"
+         NOWY='[]'
+  id 462: ODBICIE="['https://sklep998844.shoparena.pl/userdata/public/gfx/73761e124b8d154d3e08f4389a702f3b.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/62"
+         NOWY='[]'
+
+== attrs(kolejność): 509 różnic
+  id 5445: tylko ODBICIE [] | tylko NOWY []
+  id 6281: tylko ODBICIE [] | tylko NOWY []
+  id 6282: tylko ODBICIE [] | tylko NOWY []
+
+== attrs(treść): 329 różnic
+  id 5705: tylko ODBICIE [('Marka', 'Hynix'), ('Stan', 'Leżak magazynowy / z demontażu')] | tylko NOWY []
+  id 6308: tylko ODBICIE [('Pivot', 'Tak'), ('Regulacja kąta nachylenia', 'Tak'), ('Regulacja wysokości', 'Tak')] | tylko NOWY []
+  id 6333: tylko ODBICIE [('Pivot', 'Tak'), ('Regulacja wysokości', 'Tak')] | tylko NOWY []
+
+== avail: 47 różnic
+  id 6333: ODBICIE='1'
+         NOWY='99'
+  id 6342: ODBICIE='1'
+         NOWY='99'
+  id 6630: ODBICIE='1'
+         NOWY='99'
+
+== basket: 47 różnic
+  id 6333: ODBICIE='1'
+         NOWY='0'
+  id 6342: ODBICIE='1'
+         NOWY='0'
+  id 6630: ODBICIE='1'
+         NOWY='0'
+
+== stock: 40 różnic
+  id 4754: ODBICIE='9975'
+         NOWY='9974'
+  id 6342: ODBICIE='20'
+         NOWY='0'
+  id 6630: ODBICIE='12'
+         NOWY='0'
+
+== cat: 16 różnic
+  id 7450: ODBICIE='Laptopy 17 cali'
+         NOWY='Laptopy'
+  id 7512: ODBICIE='Laptopy 17 cali'
+         NOWY='Laptopy'
+  id 7515: ODBICIE='Laptopy 14 cali'
+         NOWY='Laptopy'
+
+== price: 8 różnic
+  id 7178: ODBICIE='3299'
+         NOWY='3499'
+  id 8836: ODBICIE='4649'
+         NOWY='4749'
+  id 9941: ODBICIE='5399'
+         NOWY='5499'
+
+== name: 3 różnic
+  id 10256: ODBICIE='Komputer Dell Optiplex 7060  i3-8100T 8GB 256GB Windows 11 Micro / Mini / Tiny [A] '
+         NOWY='Komputer Dell Optiplex 7060 i3-8100T 8GB 256GB Windows 11 Micro / Mini / Tiny- Brak Front Panelu'
+  id 10442: ODBICIE='Komputer HP Pro 400 G9 Mini i5-14500T 16GB DDR5 512GB SSD NVME WIFI WINDOWS 11 PRO [A]'
+         NOWY='Komputer HP Pro 400 G9 Mini i5-14400T 16GB DDR5 512GB SSD NVME WIFI WINDOWS 11 PRO [A]'
+  id 10544: ODBICIE='Laptop HP Chromebook 14 G7 Celeron N4500 | 4GB 32GB eMMC | 14" 1366 x 768 | ChromeOS [A] '
+         NOWY='Laptop HP Chromebook 14 G7 Celeron N4500 | 4GB 32GB eMMC | 14" 1366 x 768 | ChromeOS [A-] '
+
+== url: 2 różnic
+  id 10256: ODBICIE='https://kompre.pl/pl/p/Komputer-Dell-Optiplex-7060-i3-8100T-8GB-256GB-Windows-11-Micro-Mini-Tiny-A-/10256'
+         NOWY='https://kompre.pl/pl/p/Komputer-Dell-Optiplex-7060-i3-8100T-8GB-256GB-Windows-11-Micro-Mini-Tiny-Brak-Front-Panelu/10256'
+  id 10442: ODBICIE='https://kompre.pl/pl/p/Komputer-HP-Pro-400-G9-Mini-i5-14500T-16GB-DDR5-512GB-SSD-NVME-WIFI-WINDOWS-11-PRO-A/10442'
+         NOWY='https://kompre.pl/pl/p/Komputer-HP-Pro-400-G9-Mini-i5-14400T-16GB-DDR5-512GB-SSD-NVME-WIFI-WINDOWS-11-PRO-A/10442'
