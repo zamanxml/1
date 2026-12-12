@@ -1,0 +1,165 @@
+Porównanie feedów, 2026-12-05 06:06 czasu PL
+ZRODLO = oryginalny feed, ODBICIE = zamanxml/feed/kompre.xml, NOWY = ten repo, 1.xml (z Shopera)
+
+################ ZRODLO  vs  ODBICIE ################
+ZRODLO: 4144 ofert, ODBICIE: 3513 ofert
+tylko w ZRODLO: 643, tylko w ODBICIE: 12
+wspólne: 3501
+
+== desc: 3501 różnic
+  id 451: ZRODLO='"Torba do laptopa  - 12" 12,5" 13,3" 14"" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawnoś'
+         ODBICIE='Torba do laptopa - 12" 12,5" 13,3" 14" to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy.'
+  id 452: ZRODLO='"Torba na laptop FUJITSU SIEMENS 15,6\'\'" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawnośc'
+         ODBICIE="Torba na laptop FUJITSU SIEMENS 15,6'' to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy."
+  id 462: ZRODLO='"Torba etui do laptopa - PORT - 12,5"" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawności.'
+         ODBICIE='Torba etui do laptopa - PORT - 12,5" to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy.'
+
+== imgs: 2645 różnic
+  id 451: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/d659d39e3614e03d7e97542af98fea37.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/e7"
+         ODBICIE='[]'
+  id 452: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/b26dd78fba75ce37f7975df26f39208a.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/ff"
+         ODBICIE='[]'
+  id 462: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/73761e124b8d154d3e08f4389a702f3b.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/62"
+         ODBICIE='[]'
+
+== attrs(kolejność): 511 różnic
+  id 5445: tylko ZRODLO [] | tylko ODBICIE []
+  id 6281: tylko ZRODLO [] | tylko ODBICIE []
+  id 6282: tylko ZRODLO [] | tylko ODBICIE []
+
+== attrs(treść): 332 różnic
+  id 5705: tylko ZRODLO [('Marka', 'Hynix'), ('Stan', 'Leżak magazynowy / z demontażu')] | tylko ODBICIE []
+  id 6308: tylko ZRODLO [('Pivot', 'Tak'), ('Regulacja kąta nachylenia', 'Tak'), ('Regulacja wysokości', 'Tak')] | tylko ODBICIE []
+  id 6333: tylko ZRODLO [('Pivot', 'Tak'), ('Regulacja wysokości', 'Tak')] | tylko ODBICIE []
+
+== avail: 50 różnic
+  id 6333: ZRODLO='1'
+         ODBICIE='99'
+  id 6630: ZRODLO='1'
+         ODBICIE='99'
+  id 6889: ZRODLO='1'
+         ODBICIE='99'
+
+== basket: 50 różnic
+  id 6333: ZRODLO='1'
+         ODBICIE='0'
+  id 6630: ZRODLO='1'
+         ODBICIE='0'
+  id 6889: ZRODLO='1'
+         ODBICIE='0'
+
+== stock: 20 różnic
+  id 6630: ZRODLO='12'
+         ODBICIE='0'
+  id 7753: ZRODLO='46'
+         ODBICIE='45'
+  id 7824: ZRODLO='25'
+         ODBICIE='24'
+
+== cat: 16 różnic
+  id 7450: ZRODLO='Laptopy 17 cali'
+         ODBICIE='Laptopy'
+  id 7512: ZRODLO='Laptopy 17 cali'
+         ODBICIE='Laptopy'
+  id 7515: ZRODLO='Laptopy 14 cali'
+         ODBICIE='Laptopy'
+
+== price: 12 różnic
+  id 6581: ZRODLO='69'
+         ODBICIE='79'
+  id 9455: ZRODLO='95'
+         ODBICIE='105'
+  id 9592: ZRODLO='129'
+         ODBICIE='139'
+
+################ ZRODLO  vs  NOWY ################
+ZRODLO: 4144 ofert, NOWY: 3513 ofert
+tylko w ZRODLO: 643, tylko w NOWY: 12
+wspólne: 3501
+
+== desc: 3501 różnic
+  id 451: ZRODLO='"Torba do laptopa  - 12" 12,5" 13,3" 14"" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawnoś'
+         NOWY='Torba do laptopa - 12" 12,5" 13,3" 14" to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy.'
+  id 452: ZRODLO='"Torba na laptop FUJITSU SIEMENS 15,6\'\'" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawnośc'
+         NOWY="Torba na laptop FUJITSU SIEMENS 15,6'' to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy."
+  id 462: ZRODLO='"Torba etui do laptopa - PORT - 12,5"" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawności.'
+         NOWY='Torba etui do laptopa - PORT - 12,5" to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy.'
+
+== imgs: 2645 różnic
+  id 451: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/d659d39e3614e03d7e97542af98fea37.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/e7"
+         NOWY='[]'
+  id 452: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/b26dd78fba75ce37f7975df26f39208a.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/ff"
+         NOWY='[]'
+  id 462: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/73761e124b8d154d3e08f4389a702f3b.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/62"
+         NOWY='[]'
+
+== attrs(kolejność): 511 różnic
+  id 5445: tylko ZRODLO [] | tylko NOWY []
+  id 6281: tylko ZRODLO [] | tylko NOWY []
+  id 6282: tylko ZRODLO [] | tylko NOWY []
+
+== attrs(treść): 332 różnic
+  id 5705: tylko ZRODLO [('Marka', 'Hynix'), ('Stan', 'Leżak magazynowy / z demontażu')] | tylko NOWY []
+  id 6308: tylko ZRODLO [('Pivot', 'Tak'), ('Regulacja kąta nachylenia', 'Tak'), ('Regulacja wysokości', 'Tak')] | tylko NOWY []
+  id 6333: tylko ZRODLO [('Pivot', 'Tak'), ('Regulacja wysokości', 'Tak')] | tylko NOWY []
+
+== avail: 51 różnic
+  id 6333: ZRODLO='1'
+         NOWY='99'
+  id 6630: ZRODLO='1'
+         NOWY='99'
+  id 6889: ZRODLO='1'
+         NOWY='99'
+
+== basket: 51 różnic
+  id 6333: ZRODLO='1'
+         NOWY='0'
+  id 6630: ZRODLO='1'
+         NOWY='0'
+  id 6889: ZRODLO='1'
+         NOWY='0'
+
+== stock: 26 różnic
+  id 6630: ZRODLO='12'
+         NOWY='0'
+  id 7099: ZRODLO='23'
+         NOWY='22'
+  id 7451: ZRODLO='22'
+         NOWY='21'
+
+== cat: 16 różnic
+  id 7450: ZRODLO='Laptopy 17 cali'
+         NOWY='Laptopy'
+  id 7512: ZRODLO='Laptopy 17 cali'
+         NOWY='Laptopy'
+  id 7515: ZRODLO='Laptopy 14 cali'
+         NOWY='Laptopy'
+
+== price: 12 różnic
+  id 6581: ZRODLO='69'
+         NOWY='79'
+  id 9455: ZRODLO='95'
+         NOWY='105'
+  id 9592: ZRODLO='129'
+         NOWY='139'
+
+################ ODBICIE  vs  NOWY ################
+ODBICIE: 3513 ofert, NOWY: 3513 ofert
+tylko w ODBICIE: 0, tylko w NOWY: 0
+wspólne: 3513
+
+== stock: 6 różnic
+  id 7099: ODBICIE='23'
+         NOWY='22'
+  id 7451: ODBICIE='22'
+         NOWY='21'
+  id 7874: ODBICIE='123'
+         NOWY='122'
+
+== avail: 1 różnic
+  id 10599: ODBICIE='1'
+         NOWY='99'
+
+== basket: 1 różnic
+  id 10599: ODBICIE='1'
+         NOWY='0'
