@@ -1,0 +1,214 @@
+Porównanie feedów, 2026-12-11 06:06 czasu PL
+ZRODLO = oryginalny feed, ODBICIE = zamanxml/feed/kompre.xml, NOWY = ten repo, 1.xml (z Shopera)
+
+################ ZRODLO  vs  ODBICIE ################
+ZRODLO: 4158 ofert, ODBICIE: 3515 ofert
+tylko w ZRODLO: 643, tylko w ODBICIE: 0
+wspólne: 3515
+
+== desc: 3515 różnic
+  id 451: ZRODLO='"Torba do laptopa  - 12" 12,5" 13,3" 14"" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawnoś'
+         ODBICIE='Torba do laptopa - 12" 12,5" 13,3" 14" to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy.'
+  id 452: ZRODLO='"Torba na laptop FUJITSU SIEMENS 15,6\'\'" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawnośc'
+         ODBICIE="Torba na laptop FUJITSU SIEMENS 15,6'' to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy."
+  id 462: ZRODLO='"Torba etui do laptopa - PORT - 12,5"" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawności.'
+         ODBICIE='Torba etui do laptopa - PORT - 12,5" to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy.'
+
+== imgs: 2649 różnic
+  id 451: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/d659d39e3614e03d7e97542af98fea37.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/e7"
+         ODBICIE='[]'
+  id 452: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/b26dd78fba75ce37f7975df26f39208a.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/ff"
+         ODBICIE='[]'
+  id 462: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/73761e124b8d154d3e08f4389a702f3b.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/62"
+         ODBICIE='[]'
+
+== attrs(kolejność): 511 różnic
+  id 5445: tylko ZRODLO [] | tylko ODBICIE []
+  id 6281: tylko ZRODLO [] | tylko ODBICIE []
+  id 6282: tylko ZRODLO [] | tylko ODBICIE []
+
+== attrs(treść): 330 różnic
+  id 5705: tylko ZRODLO [('Marka', 'Hynix'), ('Stan', 'Leżak magazynowy / z demontażu')] | tylko ODBICIE []
+  id 6308: tylko ZRODLO [('Pivot', 'Tak'), ('Regulacja kąta nachylenia', 'Tak'), ('Regulacja wysokości', 'Tak')] | tylko ODBICIE []
+  id 6333: tylko ZRODLO [('Pivot', 'Tak'), ('Regulacja wysokości', 'Tak')] | tylko ODBICIE []
+
+== avail: 47 różnic
+  id 6333: ZRODLO='1'
+         ODBICIE='99'
+  id 6630: ZRODLO='1'
+         ODBICIE='99'
+  id 6889: ZRODLO='1'
+         ODBICIE='99'
+
+== basket: 47 różnic
+  id 6333: ZRODLO='1'
+         ODBICIE='0'
+  id 6630: ZRODLO='1'
+         ODBICIE='0'
+  id 6889: ZRODLO='1'
+         ODBICIE='0'
+
+== cat: 16 różnic
+  id 7450: ZRODLO='Laptopy 17 cali'
+         ODBICIE='Laptopy'
+  id 7512: ZRODLO='Laptopy 17 cali'
+         ODBICIE='Laptopy'
+  id 7515: ZRODLO='Laptopy 14 cali'
+         ODBICIE='Laptopy'
+
+== stock: 4 różnic
+  id 6630: ZRODLO='12'
+         ODBICIE='0'
+  id 10440: ZRODLO='38'
+         ODBICIE='40'
+  id 10476: ZRODLO='7'
+         ODBICIE='8'
+
+== price: 2 różnic
+  id 10371: ZRODLO='1049'
+         ODBICIE='949'
+  id 10372: ZRODLO='1299'
+         ODBICIE='1199'
+
+################ ZRODLO  vs  NOWY ################
+ZRODLO: 4158 ofert, NOWY: 3520 ofert
+tylko w ZRODLO: 643, tylko w NOWY: 5
+wspólne: 3515
+
+== desc: 3515 różnic
+  id 451: ZRODLO='"Torba do laptopa  - 12" 12,5" 13,3" 14"" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawnoś'
+         NOWY='Torba do laptopa - 12" 12,5" 13,3" 14" to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy.'
+  id 452: ZRODLO='"Torba na laptop FUJITSU SIEMENS 15,6\'\'" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawnośc'
+         NOWY="Torba na laptop FUJITSU SIEMENS 15,6'' to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy."
+  id 462: ZRODLO='"Torba etui do laptopa - PORT - 12,5"" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawności.'
+         NOWY='Torba etui do laptopa - PORT - 12,5" to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy.'
+
+== imgs: 2649 różnic
+  id 451: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/d659d39e3614e03d7e97542af98fea37.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/e7"
+         NOWY='[]'
+  id 452: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/b26dd78fba75ce37f7975df26f39208a.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/ff"
+         NOWY='[]'
+  id 462: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/73761e124b8d154d3e08f4389a702f3b.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/62"
+         NOWY='[]'
+
+== attrs(kolejność): 510 różnic
+  id 5445: tylko ZRODLO [] | tylko NOWY []
+  id 6281: tylko ZRODLO [] | tylko NOWY []
+  id 6282: tylko ZRODLO [] | tylko NOWY []
+
+== attrs(treść): 329 różnic
+  id 5705: tylko ZRODLO [('Marka', 'Hynix'), ('Stan', 'Leżak magazynowy / z demontażu')] | tylko NOWY []
+  id 6308: tylko ZRODLO [('Pivot', 'Tak'), ('Regulacja kąta nachylenia', 'Tak'), ('Regulacja wysokości', 'Tak')] | tylko NOWY []
+  id 6333: tylko ZRODLO [('Pivot', 'Tak'), ('Regulacja wysokości', 'Tak')] | tylko NOWY []
+
+== avail: 52 różnic
+  id 6333: ZRODLO='1'
+         NOWY='99'
+  id 6630: ZRODLO='1'
+         NOWY='99'
+  id 6889: ZRODLO='1'
+         NOWY='99'
+
+== basket: 52 różnic
+  id 6333: ZRODLO='1'
+         NOWY='0'
+  id 6630: ZRODLO='1'
+         NOWY='0'
+  id 6889: ZRODLO='1'
+         NOWY='0'
+
+== stock: 43 różnic
+  id 469: ZRODLO='32'
+         NOWY='31'
+  id 5854: ZRODLO='86'
+         NOWY='85'
+  id 6308: ZRODLO='93'
+         NOWY='92'
+
+== cat: 16 różnic
+  id 7450: ZRODLO='Laptopy 17 cali'
+         NOWY='Laptopy'
+  id 7512: ZRODLO='Laptopy 17 cali'
+         NOWY='Laptopy'
+  id 7515: ZRODLO='Laptopy 14 cali'
+         NOWY='Laptopy'
+
+== price: 3 różnic
+  id 8829: ZRODLO='3999'
+         NOWY='3399'
+  id 10371: ZRODLO='1049'
+         NOWY='949'
+  id 10372: ZRODLO='1299'
+         NOWY='1199'
+
+== url: 2 różnic
+  id 8829: ZRODLO='https://kompre.pl/pl/p/Laptop-HP-ZBook-Fury-17-G7-i7-10850-64GB-1TB-1TB-SSD-HDD-17%2C3-1920-x-1080-Windows-11-Pro-A/8829'
+         NOWY='https://kompre.pl/pl/p/Laptop-HP-ZBook-Fury-17-G7-i7-10850H-32GB-256GB-SSD-1TB-HDD-17%2C3-1920-x-1080-Windows-11-Pro-A/8829'
+  id 10089: ZRODLO='https://kompre.pl/pl/p/Monitor-Bezramkowy-EIZO-FlexScan-EV2457-24%2C1-IPS-1920x1200-Glosniki-HDMI-DP-A/10089'
+         NOWY='https://kompre.pl/pl/p/Monitor-Bezramkowy-EIZO-FlexScan-EV2457-24%2C1-IPS-1920x1200-Glosniki-HDMI-DP-A-/10089'
+
+== name: 2 różnic
+  id 8829: ZRODLO='Laptop HP ZBook Fury 17 G7 i7 - 10850 | 64GB 1TB 1TB SSD+HDD | 17,3" 1920 x 1080 | Windows 11 Pro [A]'
+         NOWY='Laptop HP ZBook Fury 17 G7 i7 - 10850H | 32GB 256GB SSD + 1TB HDD | 17,3" 1920 x 1080 | Windows 11 Pro [A]'
+  id 10089: ZRODLO='Monitor Bezramkowy EIZO FlexScan EV2457 24,1 IPS 1920x1200 Głośniki HDMI DP  [A]'
+         NOWY='Monitor Bezramkowy EIZO FlexScan EV2457 24,1 IPS 1920x1200 Głośniki HDMI DP  [A-]'
+
+################ ODBICIE  vs  NOWY ################
+ODBICIE: 3515 ofert, NOWY: 3520 ofert
+tylko w ODBICIE: 0, tylko w NOWY: 5
+wspólne: 3515
+
+== stock: 45 różnic
+  id 469: ODBICIE='32'
+         NOWY='31'
+  id 5854: ODBICIE='86'
+         NOWY='85'
+  id 6308: ODBICIE='93'
+         NOWY='92'
+
+== avail: 5 różnic
+  id 8829: ODBICIE='99'
+         NOWY='1'
+  id 9852: ODBICIE='1'
+         NOWY='99'
+  id 10005: ODBICIE='1'
+         NOWY='99'
+
+== basket: 5 różnic
+  id 8829: ODBICIE='0'
+         NOWY='1'
+  id 9852: ODBICIE='1'
+         NOWY='0'
+  id 10005: ODBICIE='1'
+         NOWY='0'
+
+== attrs(treść): 4 różnic
+  id 8829: tylko ODBICIE [('Dysk', '1TB'), ('Ilość pamięci RAM', '64GB'), ('Klawiatura (ISO lub ANSI)', 'QWERTY PL (spolszczona naklejkami), Podświetlana')] | tylko NOWY [('Dysk', '256GB'), ('Ilość pamięci RAM', '32GB'), ('Klawiatura (ISO lub ANSI)', 'QWERTY PL, Podświetlana, Numeryczna')]
+  id 10089: tylko ODBICIE [('Kondycja', '"A" poleasingowy, przetestowany'), ('Stan ekranu', 'Brak wad')] | tylko NOWY [('Kondycja', '"A-" poleasingowy, przetestowany'), ('Stan ekranu', 'Ekran posiada ryski, poświaty')]
+  id 10335: tylko ODBICIE [('Informacje dodatkowe', 'Procesor: AMD Ryzen 5 PRO 6650U 6x 2.90 - 4.50GHz ; 16MB Cache'), ('Typ pamięci RAM', 'DDR4')] | tylko NOWY [('Informacje dodatkowe', 'Procesor: AMD Ryzen 5 PRO 6650U 6x 2.90 - 4.50GHz ; 16MB Cache | W laptopie Lenovo ThinkPad T14 Gen 3 z procesorem AMD Ryzen 5 PRO 6650U zastosowano pamięć RAM typu LPDDR5-6400 MHz (lutowaną na stałe).'), ('Typ pamięci RAM', 'Inny')]
+
+== url: 2 różnic
+  id 8829: ODBICIE='https://kompre.pl/pl/p/Laptop-HP-ZBook-Fury-17-G7-i7-10850-64GB-1TB-1TB-SSD-HDD-17%2C3-1920-x-1080-Windows-11-Pro-A/8829'
+         NOWY='https://kompre.pl/pl/p/Laptop-HP-ZBook-Fury-17-G7-i7-10850H-32GB-256GB-SSD-1TB-HDD-17%2C3-1920-x-1080-Windows-11-Pro-A/8829'
+  id 10089: ODBICIE='https://kompre.pl/pl/p/Monitor-Bezramkowy-EIZO-FlexScan-EV2457-24%2C1-IPS-1920x1200-Glosniki-HDMI-DP-A/10089'
+         NOWY='https://kompre.pl/pl/p/Monitor-Bezramkowy-EIZO-FlexScan-EV2457-24%2C1-IPS-1920x1200-Glosniki-HDMI-DP-A-/10089'
+
+== name: 2 różnic
+  id 8829: ODBICIE='Laptop HP ZBook Fury 17 G7 i7 - 10850 | 64GB 1TB 1TB SSD+HDD | 17,3" 1920 x 1080 | Windows 11 Pro [A]'
+         NOWY='Laptop HP ZBook Fury 17 G7 i7 - 10850H | 32GB 256GB SSD + 1TB HDD | 17,3" 1920 x 1080 | Windows 11 Pro [A]'
+  id 10089: ODBICIE='Monitor Bezramkowy EIZO FlexScan EV2457 24,1 IPS 1920x1200 Głośniki HDMI DP  [A]'
+         NOWY='Monitor Bezramkowy EIZO FlexScan EV2457 24,1 IPS 1920x1200 Głośniki HDMI DP  [A-]'
+
+== desc: 2 różnic
+  id 8829: ODBICIE='HP ZBook Fury 17 G7 to sprzęt klasy biznesowej, który sprawdzi się w codziennej pracy, nauce i korzystaniu z internetu. Procesor Intel Core i7 (i7-108'
+         NOWY='HP ZBook Fury 17 G7 to sprzęt klasy biznesowej, który sprawdzi się w codziennej pracy, nauce i korzystaniu z internetu. Procesor Intel Core i7 (i7-108'
+  id 10089: ODBICIE='Monitor Eizo EV2457 o przekątnej 24" i rozdzielczości 1920 x 1200 sprawdzi się w biurze, w domu i jako drugi ekran do laptopa. Matryca IPS / PLS z pod'
+         NOWY='Monitor Eizo EV2457 o przekątnej 24" i rozdzielczości 1920 x 1200 sprawdzi się w biurze, w domu i jako drugi ekran do laptopa. Matryca IPS / PLS z pod'
+
+== price: 1 różnic
+  id 8829: ODBICIE='3999'
+         NOWY='3399'
+
+== imgs: 1 różnic
+  id 8829: ODBICIE='[]'
+         NOWY="['https://sklep998844.shoparena.pl/userdata/public/gfx/107389.png', 'https://sklep998844.shoparena.pl/userdata/public/gfx/107388.jpg', 'https://sklep9"
