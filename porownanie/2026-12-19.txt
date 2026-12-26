@@ -1,0 +1,177 @@
+Porównanie feedów, 2026-12-19 06:06 czasu PL
+ZRODLO = oryginalny feed, ODBICIE = zamanxml/feed/kompre.xml, NOWY = ten repo, 1.xml (z Shopera)
+
+################ ZRODLO  vs  ODBICIE ################
+ZRODLO: 4167 ofert, ODBICIE: 3524 ofert
+tylko w ZRODLO: 643, tylko w ODBICIE: 0
+wspólne: 3524
+
+== desc: 3524 różnic
+  id 451: ZRODLO='"Torba do laptopa  - 12" 12,5" 13,3" 14"" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawnoś'
+         ODBICIE='Torba do laptopa - 12" 12,5" 13,3" 14" to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy.'
+  id 452: ZRODLO='"Torba na laptop FUJITSU SIEMENS 15,6\'\'" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawnośc'
+         ODBICIE="Torba na laptop FUJITSU SIEMENS 15,6'' to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy."
+  id 462: ZRODLO='"Torba etui do laptopa - PORT - 12,5"" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawności.'
+         ODBICIE='Torba etui do laptopa - PORT - 12,5" to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy.'
+
+== imgs: 2645 różnic
+  id 451: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/d659d39e3614e03d7e97542af98fea37.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/e7"
+         ODBICIE='[]'
+  id 452: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/b26dd78fba75ce37f7975df26f39208a.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/ff"
+         ODBICIE='[]'
+  id 462: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/73761e124b8d154d3e08f4389a702f3b.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/62"
+         ODBICIE='[]'
+
+== attrs(kolejność): 511 różnic
+  id 5445: tylko ZRODLO [] | tylko ODBICIE []
+  id 6281: tylko ZRODLO [] | tylko ODBICIE []
+  id 6282: tylko ZRODLO [] | tylko ODBICIE []
+
+== attrs(treść): 331 różnic
+  id 5705: tylko ZRODLO [('Marka', 'Hynix'), ('Stan', 'Leżak magazynowy / z demontażu')] | tylko ODBICIE []
+  id 6286: tylko ZRODLO [('Regulacja kąta nachylenia', 'Tak'), ('Regulacja wysokości', 'Tak'), ('Stopa w komplecie', 'Tak')] | tylko ODBICIE [('Informacje dodatkowe', 'Brak podstawki w zestawie . Otwory vesa 100x100'), ('Stopa w komplecie', 'Nie')]
+  id 6308: tylko ZRODLO [('Pivot', 'Tak'), ('Regulacja kąta nachylenia', 'Tak'), ('Regulacja wysokości', 'Tak')] | tylko ODBICIE []
+
+== avail: 51 różnic
+  id 6333: ZRODLO='1'
+         ODBICIE='99'
+  id 6630: ZRODLO='1'
+         ODBICIE='99'
+  id 6889: ZRODLO='1'
+         ODBICIE='99'
+
+== basket: 51 różnic
+  id 6333: ZRODLO='1'
+         ODBICIE='0'
+  id 6630: ZRODLO='1'
+         ODBICIE='0'
+  id 6889: ZRODLO='1'
+         ODBICIE='0'
+
+== stock: 26 różnic
+  id 469: ZRODLO='30'
+         ODBICIE='28'
+  id 4754: ZRODLO='9973'
+         ODBICIE='9972'
+  id 6313: ZRODLO='8'
+         ODBICIE='7'
+
+== cat: 16 różnic
+  id 7450: ZRODLO='Laptopy 17 cali'
+         ODBICIE='Laptopy'
+  id 7512: ZRODLO='Laptopy 17 cali'
+         ODBICIE='Laptopy'
+  id 7515: ZRODLO='Laptopy 14 cali'
+         ODBICIE='Laptopy'
+
+== price: 2 różnic
+  id 6286: ZRODLO='99'
+         ODBICIE='75'
+  id 10224: ZRODLO='1049'
+         ODBICIE='999'
+
+== url: 2 różnic
+  id 7984: ZRODLO='https://kompre.pl/pl/p/Laptop-Apple-MacBook-Pro-A1707-2017r.-16GB-500GB-SSD-15%2C6-Mac-OS-13%2C-Ventura-A-/7984'
+         ODBICIE='https://kompre.pl/pl/p/Laptop-Apple-MacBook-Pro-A1707-2017r.-16GB-500GB-SSD-15%2C4-Mac-OS-13%2C-Ventura-A-/7984'
+  id 8416: ZRODLO='https://kompre.pl/pl/p/Laptop-Apple-MacBook-Pro-A1707-2017r.-16GB-500GB-SSD-15%2C6-Mac-OS-13%2C-Ventura-A-/8416'
+         ODBICIE='https://kompre.pl/pl/p/Laptop-Apple-MacBook-Pro-A1707-2017r.-16GB-500GB-SSD-15%2C4-Mac-OS-13%2C-Ventura-A-/8416'
+
+== name: 2 różnic
+  id 7984: ZRODLO='Laptop Apple MacBook Pro A1707 2017r. | 16GB 500GB SSD | 15,6" | Mac OS 13, Ventura [A-]'
+         ODBICIE='Laptop Apple MacBook Pro A1707 2017r. | 16GB 500GB SSD | 15,4" | Mac OS 13, Ventura [A-]'
+  id 8416: ZRODLO='Laptop Apple MacBook Pro A1707 2017r. | 16GB 500GB SSD | 15,6" | Mac OS 13, Ventura [A-]'
+         ODBICIE='Laptop Apple MacBook Pro A1707 2017r. | 16GB 500GB SSD | 15,4" | Mac OS 13, Ventura [A-]'
+
+################ ZRODLO  vs  NOWY ################
+ZRODLO: 4167 ofert, NOWY: 3524 ofert
+tylko w ZRODLO: 643, tylko w NOWY: 0
+wspólne: 3524
+
+== desc: 3524 różnic
+  id 451: ZRODLO='"Torba do laptopa  - 12" 12,5" 13,3" 14"" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawnoś'
+         NOWY='Torba do laptopa - 12" 12,5" 13,3" 14" to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy.'
+  id 452: ZRODLO='"Torba na laptop FUJITSU SIEMENS 15,6\'\'" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawnośc'
+         NOWY="Torba na laptop FUJITSU SIEMENS 15,6'' to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy."
+  id 462: ZRODLO='"Torba etui do laptopa - PORT - 12,5"" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawności.'
+         NOWY='Torba etui do laptopa - PORT - 12,5" to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy.'
+
+== imgs: 2645 różnic
+  id 451: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/d659d39e3614e03d7e97542af98fea37.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/e7"
+         NOWY='[]'
+  id 452: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/b26dd78fba75ce37f7975df26f39208a.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/ff"
+         NOWY='[]'
+  id 462: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/73761e124b8d154d3e08f4389a702f3b.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/62"
+         NOWY='[]'
+
+== attrs(kolejność): 511 różnic
+  id 5445: tylko ZRODLO [] | tylko NOWY []
+  id 6281: tylko ZRODLO [] | tylko NOWY []
+  id 6282: tylko ZRODLO [] | tylko NOWY []
+
+== attrs(treść): 331 różnic
+  id 5705: tylko ZRODLO [('Marka', 'Hynix'), ('Stan', 'Leżak magazynowy / z demontażu')] | tylko NOWY []
+  id 6286: tylko ZRODLO [('Regulacja kąta nachylenia', 'Tak'), ('Regulacja wysokości', 'Tak'), ('Stopa w komplecie', 'Tak')] | tylko NOWY [('Informacje dodatkowe', 'Brak podstawki w zestawie . Otwory vesa 100x100'), ('Stopa w komplecie', 'Nie')]
+  id 6308: tylko ZRODLO [('Pivot', 'Tak'), ('Regulacja kąta nachylenia', 'Tak'), ('Regulacja wysokości', 'Tak')] | tylko NOWY []
+
+== avail: 51 różnic
+  id 6333: ZRODLO='1'
+         NOWY='99'
+  id 6630: ZRODLO='1'
+         NOWY='99'
+  id 6889: ZRODLO='1'
+         NOWY='99'
+
+== basket: 51 różnic
+  id 6333: ZRODLO='1'
+         NOWY='0'
+  id 6630: ZRODLO='1'
+         NOWY='0'
+  id 6889: ZRODLO='1'
+         NOWY='0'
+
+== stock: 28 różnic
+  id 469: ZRODLO='30'
+         NOWY='28'
+  id 4754: ZRODLO='9973'
+         NOWY='9972'
+  id 6313: ZRODLO='8'
+         NOWY='7'
+
+== cat: 16 różnic
+  id 7450: ZRODLO='Laptopy 17 cali'
+         NOWY='Laptopy'
+  id 7512: ZRODLO='Laptopy 17 cali'
+         NOWY='Laptopy'
+  id 7515: ZRODLO='Laptopy 14 cali'
+         NOWY='Laptopy'
+
+== price: 2 różnic
+  id 6286: ZRODLO='99'
+         NOWY='75'
+  id 10224: ZRODLO='1049'
+         NOWY='999'
+
+== url: 2 różnic
+  id 7984: ZRODLO='https://kompre.pl/pl/p/Laptop-Apple-MacBook-Pro-A1707-2017r.-16GB-500GB-SSD-15%2C6-Mac-OS-13%2C-Ventura-A-/7984'
+         NOWY='https://kompre.pl/pl/p/Laptop-Apple-MacBook-Pro-A1707-2017r.-16GB-500GB-SSD-15%2C4-Mac-OS-13%2C-Ventura-A-/7984'
+  id 8416: ZRODLO='https://kompre.pl/pl/p/Laptop-Apple-MacBook-Pro-A1707-2017r.-16GB-500GB-SSD-15%2C6-Mac-OS-13%2C-Ventura-A-/8416'
+         NOWY='https://kompre.pl/pl/p/Laptop-Apple-MacBook-Pro-A1707-2017r.-16GB-500GB-SSD-15%2C4-Mac-OS-13%2C-Ventura-A-/8416'
+
+== name: 2 różnic
+  id 7984: ZRODLO='Laptop Apple MacBook Pro A1707 2017r. | 16GB 500GB SSD | 15,6" | Mac OS 13, Ventura [A-]'
+         NOWY='Laptop Apple MacBook Pro A1707 2017r. | 16GB 500GB SSD | 15,4" | Mac OS 13, Ventura [A-]'
+  id 8416: ZRODLO='Laptop Apple MacBook Pro A1707 2017r. | 16GB 500GB SSD | 15,6" | Mac OS 13, Ventura [A-]'
+         NOWY='Laptop Apple MacBook Pro A1707 2017r. | 16GB 500GB SSD | 15,4" | Mac OS 13, Ventura [A-]'
+
+################ ODBICIE  vs  NOWY ################
+ODBICIE: 3524 ofert, NOWY: 3524 ofert
+tylko w ODBICIE: 0, tylko w NOWY: 0
+wspólne: 3524
+
+== stock: 4 różnic
+  id 8467: ODBICIE='30'
+         NOWY='29'
+  id 9639: ODBICIE='199'
+         NOWY='198'
+  id 10051: ODBICIE='40'
+         NOWY='39'

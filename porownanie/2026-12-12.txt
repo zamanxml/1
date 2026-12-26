@@ -1,0 +1,173 @@
+Porównanie feedów, 2026-12-12 06:06 czasu PL
+ZRODLO = oryginalny feed, ODBICIE = zamanxml/feed/kompre.xml, NOWY = ten repo, 1.xml (z Shopera)
+
+################ ZRODLO  vs  ODBICIE ################
+ZRODLO: 4163 ofert, ODBICIE: 3522 ofert
+tylko w ZRODLO: 643, tylko w ODBICIE: 2
+wspólne: 3520
+
+== desc: 3520 różnic
+  id 451: ZRODLO='"Torba do laptopa  - 12" 12,5" 13,3" 14"" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawnoś'
+         ODBICIE='Torba do laptopa - 12" 12,5" 13,3" 14" to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy.'
+  id 452: ZRODLO='"Torba na laptop FUJITSU SIEMENS 15,6\'\'" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawnośc'
+         ODBICIE="Torba na laptop FUJITSU SIEMENS 15,6'' to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy."
+  id 462: ZRODLO='"Torba etui do laptopa - PORT - 12,5"" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawności.'
+         ODBICIE='Torba etui do laptopa - PORT - 12,5" to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy.'
+
+== imgs: 2645 różnic
+  id 451: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/d659d39e3614e03d7e97542af98fea37.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/e7"
+         ODBICIE='[]'
+  id 452: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/b26dd78fba75ce37f7975df26f39208a.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/ff"
+         ODBICIE='[]'
+  id 462: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/73761e124b8d154d3e08f4389a702f3b.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/62"
+         ODBICIE='[]'
+
+== attrs(kolejność): 511 różnic
+  id 5445: tylko ZRODLO [] | tylko ODBICIE []
+  id 6281: tylko ZRODLO [] | tylko ODBICIE []
+  id 6282: tylko ZRODLO [] | tylko ODBICIE []
+
+== attrs(treść): 332 różnic
+  id 5705: tylko ZRODLO [('Marka', 'Hynix'), ('Stan', 'Leżak magazynowy / z demontażu')] | tylko ODBICIE []
+  id 6286: tylko ZRODLO [('Informacje dodatkowe', 'Modele wysyłane losowo 2240p / L2250p / L2251p'), ('Kondycja', '"A-" poleasingowy, przetestowany'), ('Stan ekranu', 'Małe otarcia lub poświatki'), ('Złącza zewnętrzne', 'VGA, DVI')] | tylko ODBICIE [('Kondycja', '"A" poleasingowy, przetestowany'), ('Model', 'L2251P'), ('Stan ekranu', 'Brak wad'), ('Złącza zewnętrzne', 'VGA, DISPLAYPORT')]
+  id 6300: tylko ZRODLO [('Stan ekranu', 'Posiadajaą ryski, otarcia plamki')] | tylko ODBICIE [('Stan ekranu', 'Posiadają ryski, otarcia ,plamki')]
+
+== avail: 64 różnic
+  id 6286: ZRODLO='99'
+         ODBICIE='1'
+  id 6300: ZRODLO='99'
+         ODBICIE='1'
+  id 6333: ZRODLO='1'
+         ODBICIE='99'
+
+== basket: 64 różnic
+  id 6286: ZRODLO='0'
+         ODBICIE='1'
+  id 6300: ZRODLO='0'
+         ODBICIE='1'
+  id 6333: ZRODLO='1'
+         ODBICIE='0'
+
+== stock: 33 różnic
+  id 6286: ZRODLO='0'
+         ODBICIE='7'
+  id 6300: ZRODLO='0'
+         ODBICIE='4'
+  id 6630: ZRODLO='12'
+         ODBICIE='0'
+
+== cat: 16 różnic
+  id 7450: ZRODLO='Laptopy 17 cali'
+         ODBICIE='Laptopy'
+  id 7512: ZRODLO='Laptopy 17 cali'
+         ODBICIE='Laptopy'
+  id 7515: ZRODLO='Laptopy 14 cali'
+         ODBICIE='Laptopy'
+
+== price: 6 różnic
+  id 6286: ZRODLO='75'
+         ODBICIE='99'
+  id 6300: ZRODLO='59'
+         ODBICIE='49'
+  id 10274: ZRODLO='2019'
+         ODBICIE='1919'
+
+== url: 1 różnic
+  id 6286: ZRODLO='https://kompre.pl/pl/p/Monitor-Lenovo-22-TN-1680-x-1050/6286'
+         ODBICIE='https://kompre.pl/pl/p/Monitor-Lenovo-L2251P-22-TN-1680-x-1050-1610-1680X1050/6286'
+
+== name: 1 różnic
+  id 6286: ZRODLO='Monitor Lenovo 22" TN 1680 x 1050'
+         ODBICIE='Monitor Lenovo L2251P 22" TN 1680 x 1050 16:10 1680X1050'
+
+################ ZRODLO  vs  NOWY ################
+ZRODLO: 4163 ofert, NOWY: 3522 ofert
+tylko w ZRODLO: 643, tylko w NOWY: 2
+wspólne: 3520
+
+== desc: 3520 różnic
+  id 451: ZRODLO='"Torba do laptopa  - 12" 12,5" 13,3" 14"" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawnoś'
+         NOWY='Torba do laptopa - 12" 12,5" 13,3" 14" to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy.'
+  id 452: ZRODLO='"Torba na laptop FUJITSU SIEMENS 15,6\'\'" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawnośc'
+         NOWY="Torba na laptop FUJITSU SIEMENS 15,6'' to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy."
+  id 462: ZRODLO='"Torba etui do laptopa - PORT - 12,5"" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawności.'
+         NOWY='Torba etui do laptopa - PORT - 12,5" to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy.'
+
+== imgs: 2645 różnic
+  id 451: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/d659d39e3614e03d7e97542af98fea37.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/e7"
+         NOWY='[]'
+  id 452: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/b26dd78fba75ce37f7975df26f39208a.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/ff"
+         NOWY='[]'
+  id 462: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/73761e124b8d154d3e08f4389a702f3b.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/62"
+         NOWY='[]'
+
+== attrs(kolejność): 511 różnic
+  id 5445: tylko ZRODLO [] | tylko NOWY []
+  id 6281: tylko ZRODLO [] | tylko NOWY []
+  id 6282: tylko ZRODLO [] | tylko NOWY []
+
+== attrs(treść): 332 różnic
+  id 5705: tylko ZRODLO [('Marka', 'Hynix'), ('Stan', 'Leżak magazynowy / z demontażu')] | tylko NOWY []
+  id 6286: tylko ZRODLO [('Informacje dodatkowe', 'Modele wysyłane losowo 2240p / L2250p / L2251p'), ('Kondycja', '"A-" poleasingowy, przetestowany'), ('Stan ekranu', 'Małe otarcia lub poświatki'), ('Złącza zewnętrzne', 'VGA, DVI')] | tylko NOWY [('Kondycja', '"A" poleasingowy, przetestowany'), ('Model', 'L2251P'), ('Stan ekranu', 'Brak wad'), ('Złącza zewnętrzne', 'VGA, DISPLAYPORT')]
+  id 6300: tylko ZRODLO [('Stan ekranu', 'Posiadajaą ryski, otarcia plamki')] | tylko NOWY [('Stan ekranu', 'Posiadają ryski, otarcia ,plamki')]
+
+== avail: 64 różnic
+  id 6286: ZRODLO='99'
+         NOWY='1'
+  id 6300: ZRODLO='99'
+         NOWY='1'
+  id 6333: ZRODLO='1'
+         NOWY='99'
+
+== basket: 64 różnic
+  id 6286: ZRODLO='0'
+         NOWY='1'
+  id 6300: ZRODLO='0'
+         NOWY='1'
+  id 6333: ZRODLO='1'
+         NOWY='0'
+
+== stock: 37 różnic
+  id 6286: ZRODLO='0'
+         NOWY='7'
+  id 6300: ZRODLO='0'
+         NOWY='4'
+  id 6630: ZRODLO='12'
+         NOWY='0'
+
+== cat: 16 różnic
+  id 7450: ZRODLO='Laptopy 17 cali'
+         NOWY='Laptopy'
+  id 7512: ZRODLO='Laptopy 17 cali'
+         NOWY='Laptopy'
+  id 7515: ZRODLO='Laptopy 14 cali'
+         NOWY='Laptopy'
+
+== price: 6 różnic
+  id 6286: ZRODLO='75'
+         NOWY='99'
+  id 6300: ZRODLO='59'
+         NOWY='49'
+  id 10274: ZRODLO='2019'
+         NOWY='1919'
+
+== url: 1 różnic
+  id 6286: ZRODLO='https://kompre.pl/pl/p/Monitor-Lenovo-22-TN-1680-x-1050/6286'
+         NOWY='https://kompre.pl/pl/p/Monitor-Lenovo-L2251P-22-TN-1680-x-1050-1610-1680X1050/6286'
+
+== name: 1 różnic
+  id 6286: ZRODLO='Monitor Lenovo 22" TN 1680 x 1050'
+         NOWY='Monitor Lenovo L2251P 22" TN 1680 x 1050 16:10 1680X1050'
+
+################ ODBICIE  vs  NOWY ################
+ODBICIE: 3522 ofert, NOWY: 3522 ofert
+tylko w ODBICIE: 0, tylko w NOWY: 0
+wspólne: 3522
+
+== stock: 4 różnic
+  id 9996: ODBICIE='910'
+         NOWY='909'
+  id 10336: ODBICIE='9'
+         NOWY='8'
+  id 10496: ODBICIE='97'
+         NOWY='96'
