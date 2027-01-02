@@ -1,0 +1,173 @@
+Porównanie feedów, 2026-12-22 06:06 czasu PL
+ZRODLO = oryginalny feed, ODBICIE = zamanxml/feed/kompre.xml, NOWY = ten repo, 1.xml (z Shopera)
+
+################ ZRODLO  vs  ODBICIE ################
+ZRODLO: 4167 ofert, ODBICIE: 3526 ofert
+tylko w ZRODLO: 643, tylko w ODBICIE: 2
+wspólne: 3524
+
+== desc: 3524 różnic
+  id 451: ZRODLO='"Torba do laptopa  - 12" 12,5" 13,3" 14"" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawnoś'
+         ODBICIE='Torba do laptopa - 12" 12,5" 13,3" 14" to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy.'
+  id 452: ZRODLO='"Torba na laptop FUJITSU SIEMENS 15,6\'\'" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawnośc'
+         ODBICIE="Torba na laptop FUJITSU SIEMENS 15,6'' to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy."
+  id 462: ZRODLO='"Torba etui do laptopa - PORT - 12,5"" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawności.'
+         ODBICIE='Torba etui do laptopa - PORT - 12,5" to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy.'
+
+== imgs: 2645 różnic
+  id 451: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/d659d39e3614e03d7e97542af98fea37.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/e7"
+         ODBICIE='[]'
+  id 452: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/b26dd78fba75ce37f7975df26f39208a.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/ff"
+         ODBICIE='[]'
+  id 462: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/73761e124b8d154d3e08f4389a702f3b.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/62"
+         ODBICIE='[]'
+
+== attrs(kolejność): 509 różnic
+  id 5445: tylko ZRODLO [] | tylko ODBICIE []
+  id 6281: tylko ZRODLO [] | tylko ODBICIE []
+  id 6282: tylko ZRODLO [] | tylko ODBICIE []
+
+== attrs(treść): 340 różnic
+  id 5705: tylko ZRODLO [('Marka', 'Hynix'), ('Stan', 'Leżak magazynowy / z demontażu')] | tylko ODBICIE []
+  id 6286: tylko ZRODLO [('Regulacja kąta nachylenia', 'Tak'), ('Regulacja wysokości', 'Tak')] | tylko ODBICIE []
+  id 6308: tylko ZRODLO [('Pivot', 'Tak'), ('Regulacja kąta nachylenia', 'Tak'), ('Regulacja wysokości', 'Tak')] | tylko ODBICIE []
+
+== avail: 60 różnic
+  id 6333: ZRODLO='1'
+         ODBICIE='99'
+  id 6630: ZRODLO='1'
+         ODBICIE='99'
+  id 6889: ZRODLO='1'
+         ODBICIE='99'
+
+== basket: 60 różnic
+  id 6333: ZRODLO='1'
+         ODBICIE='0'
+  id 6630: ZRODLO='1'
+         ODBICIE='0'
+  id 6889: ZRODLO='1'
+         ODBICIE='0'
+
+== stock: 40 różnic
+  id 4754: ZRODLO='9972'
+         ODBICIE='9970'
+  id 6630: ZRODLO='12'
+         ODBICIE='0'
+  id 7286: ZRODLO='100'
+         ODBICIE='99'
+
+== cat: 16 różnic
+  id 7450: ZRODLO='Laptopy 17 cali'
+         ODBICIE='Laptopy'
+  id 7512: ZRODLO='Laptopy 17 cali'
+         ODBICIE='Laptopy'
+  id 7515: ZRODLO='Laptopy 14 cali'
+         ODBICIE='Laptopy'
+
+== url: 2 różnic
+  id 10067: ZRODLO='https://kompre.pl/pl/p/Monitor-27-IIYAMA-XB2780HSU-1920x1080-HDMI-DVI-VGA-Glosniki-A/10067'
+         ODBICIE='https://kompre.pl/pl/p/Monitor-27-IIYAMA-XB2780HSU-1920x1080-HDMI-DVI-VGA-Glosniki-A-/10067'
+  id 10518: ZRODLO='https://kompre.pl/pl/p/Monitor-Monitor-DELL-P2725HE-27-1920x1080px-IPS-USB-C-%2C-RJ45-100Hz-Stacja-Dokujaca/10518'
+         ODBICIE='https://kompre.pl/pl/p/Monitor-Monitor-DELL-P2725H-27-1920x1080px-IPS-USB-C-100Hz-/10518'
+
+== price: 2 różnic
+  id 10067: ZRODLO='333'
+         ODBICIE='299'
+  id 10518: ZRODLO='649'
+         ODBICIE='599'
+
+== name: 2 różnic
+  id 10067: ZRODLO="Monitor 27' IIYAMA XB2780HSU 1920x1080 HDMI DVI VGA Głośniki [A]"
+         ODBICIE="Monitor 27' IIYAMA XB2780HSU 1920x1080 HDMI DVI VGA Głośniki [A-]"
+  id 10518: ZRODLO='Monitor Monitor DELL P2725HE 27" 1920x1080px IPS USB-C , RJ45 100Hz Stacja Dokująca'
+         ODBICIE='Monitor Monitor DELL P2725H 27" 1920x1080px IPS USB-C 100Hz '
+
+################ ZRODLO  vs  NOWY ################
+ZRODLO: 4167 ofert, NOWY: 3526 ofert
+tylko w ZRODLO: 643, tylko w NOWY: 2
+wspólne: 3524
+
+== desc: 3524 różnic
+  id 451: ZRODLO='"Torba do laptopa  - 12" 12,5" 13,3" 14"" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawnoś'
+         NOWY='Torba do laptopa - 12" 12,5" 13,3" 14" to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy.'
+  id 452: ZRODLO='"Torba na laptop FUJITSU SIEMENS 15,6\'\'" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawnośc'
+         NOWY="Torba na laptop FUJITSU SIEMENS 15,6'' to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy."
+  id 462: ZRODLO='"Torba etui do laptopa - PORT - 12,5"" Otrzymujesz sprzęt, który został dokładnie przetestowany i sprawdzony pod kątem jakości oraz pełnej sprawności.'
+         NOWY='Torba etui do laptopa - PORT - 12,5" to wygodna torba, która ochroni laptopa w podróży i w drodze do pracy.'
+
+== imgs: 2645 różnic
+  id 451: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/d659d39e3614e03d7e97542af98fea37.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/e7"
+         NOWY='[]'
+  id 452: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/b26dd78fba75ce37f7975df26f39208a.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/ff"
+         NOWY='[]'
+  id 462: ZRODLO="['https://sklep998844.shoparena.pl/userdata/public/gfx/73761e124b8d154d3e08f4389a702f3b.jpg', 'https://sklep998844.shoparena.pl/userdata/public/gfx/62"
+         NOWY='[]'
+
+== attrs(kolejność): 509 różnic
+  id 5445: tylko ZRODLO [] | tylko NOWY []
+  id 6281: tylko ZRODLO [] | tylko NOWY []
+  id 6282: tylko ZRODLO [] | tylko NOWY []
+
+== attrs(treść): 340 różnic
+  id 5705: tylko ZRODLO [('Marka', 'Hynix'), ('Stan', 'Leżak magazynowy / z demontażu')] | tylko NOWY []
+  id 6286: tylko ZRODLO [('Regulacja kąta nachylenia', 'Tak'), ('Regulacja wysokości', 'Tak')] | tylko NOWY []
+  id 6308: tylko ZRODLO [('Pivot', 'Tak'), ('Regulacja kąta nachylenia', 'Tak'), ('Regulacja wysokości', 'Tak')] | tylko NOWY []
+
+== avail: 60 różnic
+  id 6333: ZRODLO='1'
+         NOWY='99'
+  id 6630: ZRODLO='1'
+         NOWY='99'
+  id 6889: ZRODLO='1'
+         NOWY='99'
+
+== basket: 60 różnic
+  id 6333: ZRODLO='1'
+         NOWY='0'
+  id 6630: ZRODLO='1'
+         NOWY='0'
+  id 6889: ZRODLO='1'
+         NOWY='0'
+
+== stock: 41 różnic
+  id 4754: ZRODLO='9972'
+         NOWY='9970'
+  id 6630: ZRODLO='12'
+         NOWY='0'
+  id 7286: ZRODLO='100'
+         NOWY='99'
+
+== cat: 16 różnic
+  id 7450: ZRODLO='Laptopy 17 cali'
+         NOWY='Laptopy'
+  id 7512: ZRODLO='Laptopy 17 cali'
+         NOWY='Laptopy'
+  id 7515: ZRODLO='Laptopy 14 cali'
+         NOWY='Laptopy'
+
+== url: 2 różnic
+  id 10067: ZRODLO='https://kompre.pl/pl/p/Monitor-27-IIYAMA-XB2780HSU-1920x1080-HDMI-DVI-VGA-Glosniki-A/10067'
+         NOWY='https://kompre.pl/pl/p/Monitor-27-IIYAMA-XB2780HSU-1920x1080-HDMI-DVI-VGA-Glosniki-A-/10067'
+  id 10518: ZRODLO='https://kompre.pl/pl/p/Monitor-Monitor-DELL-P2725HE-27-1920x1080px-IPS-USB-C-%2C-RJ45-100Hz-Stacja-Dokujaca/10518'
+         NOWY='https://kompre.pl/pl/p/Monitor-Monitor-DELL-P2725H-27-1920x1080px-IPS-USB-C-100Hz-/10518'
+
+== price: 2 różnic
+  id 10067: ZRODLO='333'
+         NOWY='299'
+  id 10518: ZRODLO='649'
+         NOWY='599'
+
+== name: 2 różnic
+  id 10067: ZRODLO="Monitor 27' IIYAMA XB2780HSU 1920x1080 HDMI DVI VGA Głośniki [A]"
+         NOWY="Monitor 27' IIYAMA XB2780HSU 1920x1080 HDMI DVI VGA Głośniki [A-]"
+  id 10518: ZRODLO='Monitor Monitor DELL P2725HE 27" 1920x1080px IPS USB-C , RJ45 100Hz Stacja Dokująca'
+         NOWY='Monitor Monitor DELL P2725H 27" 1920x1080px IPS USB-C 100Hz '
+
+################ ODBICIE  vs  NOWY ################
+ODBICIE: 3526 ofert, NOWY: 3526 ofert
+tylko w ODBICIE: 0, tylko w NOWY: 0
+wspólne: 3526
+
+== stock: 1 różnic
+  id 7828: ODBICIE='28'
+         NOWY='27'
